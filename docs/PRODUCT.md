@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Decode the v1 envelope discriminator, config mask, addresses, instructions, and signatures.
+Wrap transaction resource numbers (payload bytes, accounts, instructions, compute units) in a hashed JSON envelope with a fixed Solana transaction v1 `transactionConfig` block and show how it sizes against the 4,096-byte limit. It does not decode or inspect real transactions.
 
 ## User flow
 

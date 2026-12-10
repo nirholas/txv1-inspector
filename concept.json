@@ -2,7 +2,7 @@
   "slug": "txv1-inspector",
   "name": "TXv1 Inspector",
   "kind": "tooling",
-  "description": "Decode the v1 envelope discriminator, config mask, addresses, instructions, and signatures.",
+  "description": "Static browser tool that wraps transaction resource numbers (bytes, accounts, instructions, compute units) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a 4,096-byte meter. It cannot decode or inspect a real transaction.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
